@@ -1,7 +1,7 @@
 {
- "code": 21,
- "name": "0.21",
- "apk": "GlassCar-0.21.apk",
- "sha256": "189c569e5b80c7ce1ae662e4928d6248eaf604263841749326ddcceac5f2b38a",
- "notes": "Wi-Fi menyambung sendiri ke hotspot."
+ "code": 22,
+ "name": "0.22",
+ "apk": "GlassCar-0.22.apk",
+ "sha256": "a2d51083322f8bc79d7b4b36fd5cb2545cd72c7955b5dc531befaed69ff146d7",
+ "notes": "Lagu telefon tidak lagi dimatikan, arahan suara dan Gemini."
 }

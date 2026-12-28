@@ -1,7 +1,7 @@
 {
- "code": 24,
- "name": "0.24",
- "apk": "GlassCar-0.24.apk",
- "sha256": "694bfacab0957a0e7b423de8947436e8a2b77449fbde465da8a9a26770c3311b",
- "notes": "Mikrofon lebih peka dan ujian mikrofon."
+ "code": 25,
+ "name": "0.25",
+ "apk": "GlassCar-0.25.apk",
+ "sha256": "6198a137d102555dfefdbf565c7d26f48e0c82b724fe0a66fbdce9ab04c0b9b0",
+ "notes": "Panggilan Hey G, Google AI Mode dan carian tetapan stereng."
 }

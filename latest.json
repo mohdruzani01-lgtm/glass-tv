@@ -1,7 +1,7 @@
 {
- "code": 22,
- "name": "0.22",
- "apk": "GlassCar-0.22.apk",
- "sha256": "a2d51083322f8bc79d7b4b36fd5cb2545cd72c7955b5dc531befaed69ff146d7",
- "notes": "Lagu telefon tidak lagi dimatikan, arahan suara dan Gemini."
+ "code": 23,
+ "name": "0.23",
+ "apk": "GlassCar-0.23.apk",
+ "sha256": "f9b8b9b8368b951cb79d133f5e1e9aab70476a9298b248122aeff8669a7855cd",
+ "notes": "Butang stereng boleh membuka Arahan suara."
 }

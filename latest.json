@@ -1,7 +1,7 @@
 {
- "code": 30,
- "name": "0.30",
- "apk": "GlassCar-0.30.apk",
- "sha256": "78bcb1d10c648a180eea2f4f8ed634b1ea430ea9ad9b5cc429b5ff73af8860bc",
- "notes": "Hotspot telefon tidak lagi dimatikan setiap minit. G boleh diajar mengenali suara sendiri."
+ "code": 31,
+ "name": "0.31",
+ "apk": "GlassCar-0.31.apk",
+ "sha256": "df8b6c585d37dac15c7c27d139257da188a4ed354ea9a5c1844e85fea296cb1c",
+ "notes": "G mendengar lebih tepat, menjawab lebih pantas, dan mengawal YouTube serta carian dengan suara."
 }

@@ -1,7 +1,7 @@
 {
- "code": 38,
- "name": "0.38",
- "apk": "GlassCar-0.38.apk",
- "sha256": "9517641afbc67b4366026ddabd314fa43100de6f5b8e195da5d75203b9814cc3",
- "notes": "G menjawab lebih pantas semasa memandu. Tulisan dan suara keluar serentak. Log G ditambah."
+ "code": 39,
+ "name": "0.39",
+ "apk": "GlassCar-0.39.apk",
+ "sha256": "fcf55d61e1e3042623b5a6cbe7696999b045050f22ebb58c8fe37271618911a7",
+ "notes": "G menjawab lebih pantas semasa memandu. Tulisan dan suara keluar serentak. Kemas kini lebih stabil."
 }

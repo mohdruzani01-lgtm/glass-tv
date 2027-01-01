@@ -1,7 +1,7 @@
 {
- "code": 36,
- "name": "0.36",
- "apk": "GlassCar-0.36.apk",
- "sha256": "6c181ef47a58bc19ed83d255144b5c4192561fec905e8bab9ce477dd4823b125",
- "notes": "G kembali kecil di atas skrin, dengan gaya santai."
+ "code": 37,
+ "name": "0.37",
+ "apk": "GlassCar-0.37.apk",
+ "sha256": "441fa3cccdb234799338c517e96a10b2b8fc19b78b876ee7b83acfbad5849ec7",
+ "notes": "G menjawab semasa memandu: ayat ditanda sendiri dan dihantar semula jika talian putus."
 }

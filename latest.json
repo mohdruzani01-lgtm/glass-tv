@@ -1,7 +1,7 @@
 {
- "code": 34,
- "name": "0.34",
- "apk": "GlassCar-0.34.apk",
- "sha256": "05eb6014e6388da74bfe940e82591e76a48029502f6ec39d7d22aa77aedcba11",
- "notes": "G bercakap dengan lebih natural."
+ "code": 35,
+ "name": "0.35",
+ "apk": "GlassCar-0.35.apk",
+ "sha256": "f8f8dac2029530c8edde24e513db7c39ce6cb35e3564b99ccb47fd5e123c969f",
+ "notes": "Celah atau panggil G tanpa sentuh skrin."
 }

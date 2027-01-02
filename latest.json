@@ -1,7 +1,7 @@
 {
- "code": 41,
- "name": "0.41",
- "apk": "GlassCar-0.41.apk",
- "sha256": "40eed13e9e1542508fb3dd44accc8173195da3899f3be0baa3656daf17ce2530",
- "notes": "Sembang berterusan dihidupkan semula. Scroll halaman Google dibaiki. Bacaan lebih pendek supaya G boleh terus mendengar."
+ "code": 42,
+ "name": "0.42",
+ "apk": "GlassCar-0.42.apk",
+ "sha256": "4e46ed9c84137caeab0ae884b837464651fe2c1e0ca94d453852ffc6cd1d4f79",
+ "notes": "Ikon mic di Home kini suis hidup dan mati. Tekan lama untuk terus panggil G."
 }
